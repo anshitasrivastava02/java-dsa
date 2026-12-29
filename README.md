@@ -14,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0989-add-to-array-form-of-integer](https://github.com/anshitasrivastava02/java-dsa/tree/master/0989-add-to-array-form-of-integer) |
+## Stack
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/anshitasrivastava02/java-dsa/tree/master/0155-min-stack) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/anshitasrivastava02/java-dsa/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
